@@ -1,0 +1,9 @@
+# 旧仓库的只读参考副本，不进新仓库
+reference/
+
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

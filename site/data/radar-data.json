@@ -1,0 +1,244 @@
+{
+  "schema": "gfrr-radar-v1",
+  "updatedAt": "2026-12-08T06:52:32.276Z",
+  "mainPressureReadout": {
+    "contractVersion": "ofr-primary-pressure-observation-v1",
+    "modelId": "ofr_fsi_published_index",
+    "asOf": "2026-12-08T06:52:32.276Z",
+    "status": "available",
+    "currentEligible": true,
+    "source": {
+      "provider": "Office of Financial Research",
+      "sourceUrl": "https://www.financialresearch.gov/financial-stress-index/",
+      "observedDate": "2026-12-03",
+      "retrievedAt": "2026-12-08T06:52:32.216Z",
+      "snapshotSha256": "787d6fb4ff318ed5ba6431877d8d907af1681624402bd6a95257471d17bb33a6",
+      "firstReleaseHistory": false,
+      "publicationLagNote": "数据约为两个营业日前，实际观察日单列。"
+    },
+    "retrieval": {
+      "attemptedAt": "2026-12-08T06:52:32.276Z",
+      "status": "received",
+      "fallbackUsed": false,
+      "error": null
+    },
+    "index": {
+      "value": -2.227,
+      "observedDate": "2026-12-03",
+      "ageDays": 5,
+      "freshnessMaxCalendarDays": 7
+    },
+    "lastKnown": {
+      "value": -2.227,
+      "observedDate": "2026-12-03"
+    },
+    "weeklyChange": {
+      "value": -1.101,
+      "fromDate": "2026-11-26",
+      "toDate": "2026-12-03",
+      "targetDate": "2026-11-26",
+      "meaning": "change_from_dated_observation_approximately_one_week_prior"
+    },
+    "percentile": {
+      "value": 42.11967149002738,
+      "method": "strict_prior_midrank",
+      "years": 10,
+      "minimumRows": 2000,
+      "startDate": "2016-12-03",
+      "endDateExclusive": "2026-12-03",
+      "historyRows": 2557,
+      "firstObservation": "2016-12-05",
+      "lastObservation": "2026-12-02",
+      "maxGapDays": 4,
+      "lower": 1077,
+      "equal": 0,
+      "reasons": [],
+      "meaning": "historical_relative_position_not_crisis_probability"
+    },
+    "history": [
+      {
+        "date": "2026-10-06",
+        "value": -2.152
+      },
+      {
+        "date": "2026-10-07",
+        "value": -1.929
+      },
+      {
+        "date": "2026-10-08",
+        "value": -1.999
+      },
+      {
+        "date": "2026-10-09",
+        "value": -2.122
+      },
+      {
+        "date": "2026-10-12",
+        "value": -2.154
+      },
+      {
+        "date": "2026-10-13",
+        "value": -2.139
+      },
+      {
+        "date": "2026-10-14",
+        "value": -2.195
+      },
+      {
+        "date": "2026-10-15",
+        "value": -1.868
+      },
+      {
+        "date": "2026-10-16",
+        "value": -1.867
+      },
+      {
+        "date": "2026-10-19",
+        "value": -1.893
+      },
+      {
+        "date": "2026-10-20",
+        "value": -1.881
+      },
+      {
+        "date": "2026-10-21",
+        "value": -1.975
+      },
+      {
+        "date": "2026-10-22",
+        "value": -1.479
+      },
+      {
+        "date": "2026-10-23",
+        "value": -1.319
+      },
+      {
+        "date": "2026-10-26",
+        "value": -1.569
+      },
+      {
+        "date": "2026-10-27",
+        "value": -1.913
+      },
+      {
+        "date": "2026-10-28",
+        "value": -1.829
+      },
+      {
+        "date": "2026-10-29",
+        "value": -2.117
+      },
+      {
+        "date": "2026-10-30",
+        "value": -1.392
+      },
+      {
+        "date": "2026-11-02",
+        "value": -1.472
+      },
+      {
+        "date": "2026-11-03",
+        "value": -1.484
+      },
+      {
+        "date": "2026-11-04",
+        "value": -2.162
+      },
+      {
+        "date": "2026-11-05",
+        "value": -1.388
+      },
+      {
+        "date": "2026-11-06",
+        "value": -1.079
+      },
+      {
+        "date": "2026-11-09",
+        "value": -1.56
+      },
+      {
+        "date": "2026-11-10",
+        "value": -1.834
+      },
+      {
+        "date": "2026-11-11",
+        "value": -1.95
+      },
+      {
+        "date": "2026-11-12",
+        "value": -1.88
+      },
+      {
+        "date": "2026-11-13",
+        "value": -1.874
+      },
+      {
+        "date": "2026-11-16",
+        "value": -1.555
+      },
+      {
+        "date": "2026-11-17",
+        "value": -1.129
+      },
+      {
+        "date": "2026-11-18",
+        "value": -1.387
+      },
+      {
+        "date": "2026-11-19",
+        "value": -1.259
+      },
+      {
+        "date": "2026-11-20",
+        "value": -0.449
+      },
+      {
+        "date": "2026-11-23",
+        "value": -1.082
+      },
+      {
+        "date": "2026-11-24",
+        "value": -1.141
+      },
+      {
+        "date": "2026-11-25",
+        "value": -0.796
+      },
+      {
+        "date": "2026-11-26",
+        "value": -1.126
+      },
+      {
+        "date": "2026-11-27",
+        "value": -1.426
+      },
+      {
+        "date": "2026-11-30",
+        "value": -1.659
+      },
+      {
+        "date": "2026-12-01",
+        "value": -1.747
+      },
+      {
+        "date": "2026-12-02",
+        "value": -1.783
+      },
+      {
+        "date": "2026-12-03",
+        "value": -2.227
+      }
+    ],
+    "contributionsPublished": false,
+    "boundaries": {
+      "calibratedProbability": false,
+      "crisisStateAssigned": false,
+      "oldThresholdsApplied": false,
+      "tailFloorAdded": false,
+      "worldOrderAdded": false,
+      "decisionMapping": null,
+      "positionMapping": null,
+      "notInvestmentAdvice": true
+    }
+  }
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="全球金融风险雷达：每日更新的宏观风险简报" />
+  <title>全球金融风险雷达 · Global Financial Risk Radar</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Noto+Serif+SC:wght@400;500;600;700;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="data-loading">
+  <nav class="page-bookmarks" aria-label="站内页面切换">
+    <span class="pbm pbm-pending" title="尚未搬入新版">每周周报</span>
+    <a class="pbm pbm-active" href="index.html" aria-current="page">全球雷达</a>
+    <span class="pbm pbm-pending" title="尚未搬入新版">AI泡沫</span>
+    <span class="pbm pbm-pending" title="尚未搬入新版">油市观察</span>
+    <span class="pbm pbm-pending" title="尚未搬入新版">四周期嵌套观察</span>
+  </nav>
+
+  <div class="container">
+    <header class="masthead">
+      <div class="masthead-row">
+        <div>
+          <div class="kicker">每日更新 · 宏观风险简报</div>
+          <h1 class="title">全球金融风险雷达<br /><em>Global Financial Risk Radar</em></h1>
+        </div>
+        <div class="issue-meta">
+          <div><strong id="meta-observed">观察日 —</strong></div>
+          <div id="meta-retrieved">获取时间 —</div>
+          <div id="meta-status">数据状态 —</div>
+        </div>
+      </div>
+    </header>
+
+    <section class="editorial-section" id="pressure" style="--section-accent: var(--risk-red);">
+      <header class="editorial-section-header">
+        <span class="section-kicker">现在压力怎样</span>
+      </header>
+      <div class="editorial-section-body">
+        <article class="editorial-big-number">
+          <div class="big-left">
+            <div class="label">金融压力 · OFR 金融压力指数</div>
+            <div class="big-left-score">
+              <div class="value" id="ofr-value">—</div>
+              <div class="breakdown" id="ofr-attribution">官方读数待更新。</div>
+              <div class="breakdown">官方发表的指数原值，不是危机概率，也不是见顶预测。</div>
+            </div>
+          </div>
+          <div class="big-right">
+            <div class="verdict-kicker">金融压力观测</div>
+            <h2 id="ofr-headline">等待数据</h2>
+            <p id="ofr-body">正在读取最新数据。数据到达前，本页不显示读数或结论。</p>
+            <p class="scale-note" id="ofr-percentile">十年历史位置待累计</p>
+            <p class="scale-note">原值高于 0：压力高于历史平均；低于 0：低于历史平均。历史位置表示与过去十年相比所处的相对位置，不是危机概率，也不是新的风险评分。</p>
+          </div>
+          <div class="big-footer">
+            <div><div class="k">实际观察日</div><div class="v" id="ofr-observed">—</div></div>
+            <div><div class="k">约一周变化</div><div class="v" id="ofr-weekly">—</div></div>
+            <div><div class="k">数据状态</div><div class="v" id="ofr-health">—</div></div>
+          </div>
+        </article>
+
+        <div class="trend-block">
+          <h3>近期原值</h3>
+          <p class="trend-note">官方总指数 · 0 为历史平均参考，不是危机阈值 · 约两个月有日期的观察；历史可能修订，不是首次发布版本</p>
+          <svg id="ofr-trend" class="trend-svg" role="img" aria-label="OFR 金融压力指数近两个月走势"></svg>
+          <p class="trend-note" id="ofr-provenance">观察日、获取时间与计算时间待核验。</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="method">
+      <div class="method-grid">
+        <div>
+          <h4>方法</h4>
+          主读数是美国金融研究办公室（OFR）发表的金融压力指数原值，约滞后两个营业日，不是实时行情。十年历史位置只作辅助参考。
+        </div>
+        <div>
+          <h4>来源</h4>
+          <a href="https://www.financialresearch.gov/financial-stress-index/" rel="noopener">美国金融研究办公室 · 金融压力指数</a>。本站只引用其公开发表的总指数，与该机构无隶属或背书关系。
+        </div>
+        <div>
+          <h4>免责</h4>
+          本站用于风险观察与证据整理，不构成投资建议，不提供仓位或买卖指令。
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="scripts/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "gfrr",
+  "version": "0.1.0",
+  "private": true,
+  "description": "全球金融风险雷达（Global Financial Risk Radar）",
+  "type": "module",
+  "engines": { "node": ">=24 <25" },
+  "scripts": {
+    "build": "node src/build-radar.mjs",
+    "check": "node src/validate-data.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "serve": "node tools/serve.mjs"
+  }
+}

@@ -1,0 +1,69 @@
+# 每日主线 + 发布。
+# 定时或手动触发时：取数 → 生成 → 校验 → 提交数据 → 发布网页。
+# 代码推送到主干时：不取数，只测试、校验、发布。
+# 校验不过就停在校验那一步，线上保留上一版。
+name: 每日更新与发布
+
+on:
+  schedule:
+    - cron: '30 22 * * *'   # 每天 22:30 UTC，与旧站每日管线同一时间
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: 取数、校验
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e # v6
+        with:
+          node-version-file: .nvmrc
+      - name: 测试
+        run: npm test
+      - name: 取数并生成数据
+        if: github.event_name != 'push'
+        run: npm run build
+      - name: 数据契约校验
+        run: npm run check
+      - name: 提交数据
+        if: github.event_name != 'push'
+        run: |
+          if git diff --quiet -- site/data; then
+            echo "数据没有变化，不提交。"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git commit -m "数据：每日更新"
+          git push
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+        with:
+          path: site
+
+  deploy:
+    name: 发布网页
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5
