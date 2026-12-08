@@ -1,23 +1,23 @@
 {
   "schema": "gfrr-radar-v1",
-  "updatedAt": "2026-12-08T06:52:32.276Z",
+  "updatedAt": "2026-12-08T07:05:53.879Z",
   "mainPressureReadout": {
     "contractVersion": "ofr-primary-pressure-observation-v1",
     "modelId": "ofr_fsi_published_index",
-    "asOf": "2026-12-08T06:52:32.276Z",
+    "asOf": "2026-12-08T07:05:53.879Z",
     "status": "available",
     "currentEligible": true,
     "source": {
       "provider": "Office of Financial Research",
       "sourceUrl": "https://www.financialresearch.gov/financial-stress-index/",
       "observedDate": "2026-12-03",
-      "retrievedAt": "2026-12-08T06:52:32.216Z",
+      "retrievedAt": "2026-12-08T07:05:53.822Z",
       "snapshotSha256": "787d6fb4ff318ed5ba6431877d8d907af1681624402bd6a95257471d17bb33a6",
       "firstReleaseHistory": false,
       "publicationLagNote": "数据约为两个营业日前，实际观察日单列。"
     },
     "retrieval": {
-      "attemptedAt": "2026-12-08T06:52:32.276Z",
+      "attemptedAt": "2026-12-08T07:05:53.879Z",
       "status": "received",
       "fallbackUsed": false,
       "error": null
