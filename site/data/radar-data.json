@@ -1,65 +1,61 @@
 {
   "schema": "gfrr-radar-v1",
-  "updatedAt": "2026-12-10T10:41:40.290Z",
+  "updatedAt": "2026-12-11T11:43:03.293Z",
   "mainPressureReadout": {
     "contractVersion": "ofr-primary-pressure-observation-v1",
     "modelId": "ofr_fsi_published_index",
-    "asOf": "2026-12-10T10:41:40.290Z",
+    "asOf": "2026-12-11T11:43:03.293Z",
     "status": "available",
     "currentEligible": true,
     "source": {
       "provider": "Office of Financial Research",
       "sourceUrl": "https://www.financialresearch.gov/financial-stress-index/",
-      "observedDate": "2026-12-07",
-      "retrievedAt": "2026-12-10T10:41:40.183Z",
-      "snapshotSha256": "485433b789fcb859a0c7d3b345bd681f321a050d23a33d155631c2a16ede49e2",
+      "observedDate": "2026-12-08",
+      "retrievedAt": "2026-12-11T11:43:03.254Z",
+      "snapshotSha256": "55137baa63fd77d48dd1c1acdc868d4e890d6c885a78253f522ab92288829a11",
       "firstReleaseHistory": false,
       "publicationLagNote": "数据约为两个营业日前，实际观察日单列。"
     },
     "retrieval": {
-      "attemptedAt": "2026-12-10T10:41:40.290Z",
+      "attemptedAt": "2026-12-11T11:43:03.293Z",
       "status": "received",
       "fallbackUsed": false,
       "error": null
     },
     "index": {
-      "value": -1.458,
-      "observedDate": "2026-12-07",
+      "value": -1.558,
+      "observedDate": "2026-12-08",
       "ageDays": 3,
       "freshnessMaxCalendarDays": 7
     },
     "lastKnown": {
-      "value": -1.458,
-      "observedDate": "2026-12-07"
+      "value": -1.558,
+      "observedDate": "2026-12-08"
     },
     "weeklyChange": {
-      "value": 0.20100000000000007,
-      "fromDate": "2026-11-30",
-      "toDate": "2026-12-07",
-      "targetDate": "2026-11-30",
+      "value": 0.18900000000000006,
+      "fromDate": "2026-12-01",
+      "toDate": "2026-12-08",
+      "targetDate": "2026-12-01",
       "meaning": "change_from_dated_observation_approximately_one_week_prior"
     },
     "percentile": {
-      "value": 67.1490027375831,
+      "value": 64.21587798201017,
       "method": "strict_prior_midrank",
       "years": 10,
       "minimumRows": 2000,
-      "startDate": "2016-12-07",
-      "endDateExclusive": "2026-12-07",
+      "startDate": "2016-12-08",
+      "endDateExclusive": "2026-12-08",
       "historyRows": 2557,
-      "firstObservation": "2016-12-07",
-      "lastObservation": "2026-12-04",
+      "firstObservation": "2016-12-08",
+      "lastObservation": "2026-12-07",
       "maxGapDays": 4,
-      "lower": 1716,
-      "equal": 2,
+      "lower": 1642,
+      "equal": 0,
       "reasons": [],
       "meaning": "historical_relative_position_not_crisis_probability"
     },
     "history": [
-      {
-        "date": "2026-10-08",
-        "value": -1.999
-      },
       {
         "date": "2026-10-09",
         "value": -2.122
@@ -227,6 +223,10 @@
       {
         "date": "2026-12-07",
         "value": -1.458
+      },
+      {
+        "date": "2026-12-08",
+        "value": -1.558
       }
     ],
     "contributionsPublished": false,
